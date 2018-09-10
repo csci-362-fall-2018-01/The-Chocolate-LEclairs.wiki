@@ -22,4 +22,4 @@ Initial Rankings:
    - **Brief Description**: OpenPetra.org is meant to provide a one-stop-shop for all of a nonprofit organization’s needs, aggregating information relevant to handling such things as bookkeeping, personnel and conference management, reporting, and mail merging.
    - **Why We’re Choosing It**:
 
-**Final Decision**: Sugar Labs
+## **Final Decision**: Sugar Labs
