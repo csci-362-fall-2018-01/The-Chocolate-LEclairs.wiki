@@ -4,7 +4,7 @@ Welcome to the The-Chocolate-LEclairs wiki!
 
 Initial Rankings:
 1. Celestia
-   - Language: C++
+  - Language: C++
  - Distro: Linux
  - Short Blurb: Space Simulation
  - Brief Description: Celestia is a free open-source space simulation software allowing free exploration of the universe.
