@@ -4,26 +4,22 @@ Welcome to the The-Chocolate-LEclairs wiki!
 
 Initial Rankings:
 1. Celestia
-  - Language: C++
- - Distro: Linux
- - Short Blurb: Space Simulation
- - Brief Description: Celestia is a free open-source space simulation software allowing free exploration of the universe.
- - Why We’re Choosing It: 
+   - Language: C++
+   - Distro: Linux
+   - Short Blurb: Space Simulation
+   - Brief Description: Celestia is a free open-source space simulation software allowing free exploration of the universe.
+   - Why We’re Choosing It: 
 2. Sugar Labs
- - Language: Python
- - Distro: Debian, Fedora, Ubuntu
- - Short Blurb: Education Through Technology
- - Brief Description: Sugar Labs is a software made as an extension of the One Laptop Per Child project, focused on making 
-   classroom learning fun, relatable, and easily accessible via the use of modern technology. It provides educators with a 
-   go-to for educational tools and resources as well as an easily available platform for schools and students.
- - Why We’re Choosing It:
+   - Language: Python
+   - Distro: Debian, Fedora, Ubuntu
+   - Short Blurb: Education Through Technology
+   - Brief Description: Sugar Labs is a software made as an extension of the One Laptop Per Child project, focused on making classroom learning fun, relatable, and easily accessible via the use of modern technology. It provides educators with a go-to for educational tools and resources as well as an easily available platform for schools and students.
+   - Why We’re Choosing It:
 3. OpenPetra.org
- - Language: C#
- - Distro: CentOS 7
- - Short Blurb: Administration Software for Nonprofits
- - Brief Description: OpenPetra.org is meant to provide a one-stop-shop for all of an organization’s needs, aggregating 
-   information relevant to handling such things as bookkeeping, personnel and conference management, reporting, and mail 
-   merging.
- - Why We’re Choosing It:
+   - Language: C#
+   - Distro: CentOS 7
+   - Short Blurb: Administration Software for Nonprofits
+   - Brief Description: OpenPetra.org is meant to provide a one-stop-shop for all of an organization’s needs, aggregating information relevant to handling such things as bookkeeping, personnel and conference management, reporting, and mail merging.
+  - Why We’re Choosing It:
 
 Final Decision - Sugar Labs
