@@ -1,6 +1,6 @@
 Welcome to the The-Chocolate-LEclairs wiki!
 
-# **Deliverable 0: Project Decision**
+# Deliverable 0: Project Decision
 
 Initial Rankings:
 1. Celestia:
@@ -20,6 +20,6 @@ Initial Rankings:
    - **Distro**: CentOS 7
    - **Short Blurb**: Administration Software for Nonprofits
    - **Brief Description**: OpenPetra.org is meant to provide a one-stop-shop for all of a nonprofit organization’s needs, aggregating information relevant to handling such things as bookkeeping, personnel and conference management, reporting, and mail merging.
-   - **Why We’re Choosing It**:
+   - **Why We’re Choosing It**: Our experience in working in non-profit organizations and having family members working in these settings has shown the need and usefulness for such software.
 
-## **Final Decision**: Sugar Labs
+**Final Decision**: Sugar Labs
