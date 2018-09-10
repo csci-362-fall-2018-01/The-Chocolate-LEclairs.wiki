@@ -7,7 +7,7 @@ Initial Rankings:
    - **Language**: C++
    - **Distro**: Linux
    - **Short Blurb**: Space Simulation
-   - **Brief Description**: Celestia is a free open-source space simulation software allowing free exploration of the universe.
+   - **Brief Description**: Celestia is a space simulation software, opening up researchers and hobbyists alike to explore the universe. This software aggregates physics and astrophysics data, allowing one to see such values as revolution period, rotation period, etc.
    - **Why We’re Choosing It**: 
 2. Sugar Labs:
    - **Language**: Python
@@ -19,7 +19,7 @@ Initial Rankings:
    - **Language**: C#
    - **Distro**: CentOS 7
    - **Short Blurb**: Administration Software for Nonprofits
-   - **Brief Description**: OpenPetra.org is meant to provide a one-stop-shop for all of an organization’s needs, aggregating information relevant to handling such things as bookkeeping, personnel and conference management, reporting, and mail merging.
+   - **Brief Description**: OpenPetra.org is meant to provide a one-stop-shop for all of a nonprofit organization’s needs, aggregating information relevant to handling such things as bookkeeping, personnel and conference management, reporting, and mail merging.
    - **Why We’re Choosing It**:
 
 **Final Decision**: Sugar Labs
