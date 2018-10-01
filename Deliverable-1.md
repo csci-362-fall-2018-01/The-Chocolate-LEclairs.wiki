@@ -1,4 +1,4 @@
-# Deliverable 1: Testing:
+# Testing:
 
 SugarLabs provided multiple testing files for us to use. While the files were there, there was not much explanation on how to use the tests. We were able to open the files and run then, but there was no feedback on what they were actually testing. From there we went to Python’s unittest documentation to see how we can use these files. Based on that we were able to get most files tested and got working output as shown above. Some of the files did give us a few errors.
 
