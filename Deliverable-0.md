@@ -1,4 +1,6 @@
-# Deliverable 0: Project Decision
+# Project Decision
+
+September 10, 2018
 
 Initial Rankings:
 1. Celestia:
