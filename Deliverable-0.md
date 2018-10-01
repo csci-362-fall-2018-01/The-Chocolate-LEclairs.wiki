@@ -1,5 +1,3 @@
-Welcome to the The-Chocolate-LEclairs wiki!
-
 # Deliverable 0: Project Decision
 
 Initial Rankings:
