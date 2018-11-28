@@ -8,3 +8,4 @@ Contributors: Blaine Billings, Alex Skiff, Justin Willis, Chase Myers, Carson Ba
 [Deliverable 2](https://github.com/csci-362-fall-2018-01/The-Chocolate-LEclairs/wiki/Deliverable-2)<br>
 [Deliverable 3](https://github.com/csci-362-fall-2018-01/The-Chocolate-LEclairs/wiki/Deliverable-3)<br>
 [Deliverable 4](https://github.com/csci-362-fall-2018-01/The-Chocolate-LEclairs/wiki/Deliverable-4)<br>
+[Deliverable 5](https://github.com/csci-362-fall-2018-01/The-Chocolate-LEclairs/wiki/Deliverable-5)<br>
